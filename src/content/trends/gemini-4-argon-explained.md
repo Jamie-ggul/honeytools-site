@@ -2,13 +2,15 @@
 title: "Gemini 4 Argon Explained: Release Date, Pricing, Benchmarks, and Who Can Actually Use It"
 description: "Google's new flagship model claims the benchmark lead over OpenAI and Anthropic, and since October 13 it's open to developers and subscribers. Here's what Gemini 4 Argon is, what it costs, and how much to trust the numbers."
 pubDate: 2026-10-03
-updatedDate: 2026-11-24
+updatedDate: 2026-12-01
 tags: ["AI Trends", "Google", "Gemini", "AI Models"]
 mainKeyword: "Gemini 4 Argon"
 draft: false
 ---
 
-**Update, November 24, 2026:** Argon now has siblings. Google added **Gemini 4 Hydrogen** (November 12), a faster, cheaper everyday model at $1.50 / $7.50 per million tokens, and **Gemini 4 Neon** (November 18), which sits between Hydrogen and the top-end Gemini 4 Carbon at $3 / $15. Argon's own price still doubles on December 1. See the new section below.
+**Update, December 1, 2026:** Argon's introductory pricing has ended. Since December 1, Gemini 4 Argon (and Gemini 4 Carbon) cost $4 per million input tokens and $20 per million output tokens, with cached input at $0.20, per the date-based prices on Google's pricing page. We've updated the tables and FAQ below.
+
+**Update, November 24, 2026:** Argon now has siblings. Google added **Gemini 4 Hydrogen** (November 12), a faster, cheaper everyday model at $1.50 / $7.50 per million tokens, and **Gemini 4 Neon** (November 18), which sits between Hydrogen and the top-end Gemini 4 Carbon at $3 / $15. Argon's own price doubled on December 1. See the section below.
 
 **Update, October 16, 2026:** This post originally covered Argon's September 30 launch, when access was limited to vetted cybersecurity defenders. On October 13, Google began rolling Argon out more broadly, so we've rewritten the sections on availability and pricing. The benchmark figures are unchanged and still vendor-reported.
 
@@ -46,10 +48,10 @@ Google describes the rollout as staged by product and subscription tier, so the 
 
 | | Input (per 1M tokens) | Output (per 1M tokens) | Cached input |
 |---|---|---|---|
-| Argon, through November 30, 2026 | $2 | $10 | $0.10 |
-| Argon, from December 1, 2026 | $4 | $20 | $0.20 |
+| Argon, since December 1, 2026 | $4 | $20 | $0.20 |
+| Argon, introductory price (ended November 30, 2026) | $2 | $10 | $0.10 |
 
-Google's pricing page says the output price includes thinking tokens, which matters for models that reason at length. Caching is implicit only; explicit caching isn't supported. For context, the standard rate matches Claude Opus 5.5's price, and the introductory rate is about one-fifth of GPT-6 Astra's $10/$50 pricing. If you want to see what these prices mean for your own request sizes, try our free [LLM API cost calculator](/tools/llm-api-cost-calculator/).
+Google's pricing page says the output price includes thinking tokens, which matters for models that reason at length. Caching is implicit only; explicit caching isn't supported. For context, the current $4 / $20 rate matches Claude Opus 5.5's price and is half of GPT-6.2 Astra's $8 / $40. If you want to see what these prices mean for your own request sizes, try our free [LLM API cost calculator](/tools/llm-api-cost-calculator/).
 
 ## The Benchmarks, and Why to Be Careful
 
@@ -79,7 +81,7 @@ Argon's cybersecurity capabilities are the reason for the staged rollout. Google
 
 **If you're an individual user**, you can try Argon in the Gemini app if you subscribe to Google AI Pro or Ultra. Check the model picker, since rollout varies by product and plan.
 
-**If you build with APIs**, the introductory pricing runs through November 30, so plan for the $4/$20 rate that starts on December 1 and test it against your own workload rather than the leaderboard.
+**If you build with APIs**, budget at the $4/$20 rate that has applied since December 1, and test it against your own workload rather than the leaderboard.
 
 **If you work in security**, the Fairwind Program is the relevant path for the unfiltered version, and the main thing to watch is how Google handles the gap between the restricted and public versions.
 
@@ -91,8 +93,8 @@ Argon is no longer Google's only Gemini 4 model. Prices below are from Google's 
 |---|---|---|---|---|
 | Gemini 4 Hydrogen | $1.50 | $7.50 | $0.075 | Fast everyday model, launched November 12 |
 | Gemini 4 Neon | $3.00 | $15.00 | $0.15 | Between Hydrogen and Carbon, launched November 18 |
-| Gemini 4 Argon | $2 → $4 on Dec 1 | $10 → $20 on Dec 1 | $0.10 → $0.20 | Code and analysis |
-| Gemini 4 Carbon | $2 → $4 on Dec 1 | $10 → $20 on Dec 1 | $0.10 → $0.20 | Google's deepest, long-horizon model |
+| Gemini 4 Argon | $4 (was $2 until Nov 30) | $20 (was $10) | $0.20 (was $0.10) | Code and analysis |
+| Gemini 4 Carbon | $4 (was $2 until Nov 30) | $20 (was $10) | $0.20 (was $0.10) | Google's deepest, long-horizon model |
 
 A few points from Google's launch posts and coverage:
 
@@ -100,12 +102,12 @@ A few points from Google's launch posts and coverage:
 - **Neon is the middle option.** Google pitches it as frontier-level reasoning for frequent coding and analysis work at lower cost and higher speed than Carbon. Reports say it has the same 1M-token context window as Hydrogen with four thinking levels (Low, Medium, High, Extra High).
 - **Argon's place is shrinking.** With Neon's launch, coverage reports that the Gemini app's model picker now lists Hydrogen, Neon and Carbon rather than Argon. Argon is still listed on the API pricing page as of November 24, but if you're choosing a model today, Neon or Carbon are the ones Google is pointing people to.
 
-Once Argon's price doubles on December 1, Neon ($3 / $15) will be cheaper than Argon ($4 / $20) per token. Plug your own request sizes into our [LLM API cost calculator](/tools/llm-api-cost-calculator/), which now includes Hydrogen and Neon.
+Now that Argon's price has doubled, Neon ($3 / $15) is cheaper than Argon ($4 / $20) per token. Plug your own request sizes into our [LLM API cost calculator](/tools/llm-api-cost-calculator/), which now includes Hydrogen and Neon.
 
 ## FAQ
 
 **What's the difference between Gemini 4 Argon, Neon, and Hydrogen?**
-Hydrogen is the fast, cheap everyday model ($1.50 / $7.50), Neon sits in the middle ($3 / $15), and Argon and Carbon are the heavier models ($2 / $10 until November 30, then $4 / $20). Prices are per million input / output tokens from Google's API pricing page.
+Hydrogen is the fast, cheap everyday model ($1.50 / $7.50), Neon sits in the middle ($3 / $15), and Argon and Carbon are the heavier models ($4 / $20 since December 1; $2 / $10 before that). Prices are per million input / output tokens from Google's API pricing page.
 
 **Is Gemini 4 Argon available to the public?**
 Mostly, since October 13. Developers can use it through the Gemini API and Google AI Studio on a paid setup, and Google AI Pro and Ultra subscribers can use it in the Gemini app. The version without cyber guardrails is still limited to vetted defenders.
@@ -114,7 +116,7 @@ Mostly, since October 13. Developers can use it through the Gemini API and Googl
 According to Google's own reported benchmarks, it leads on most of the tests it disclosed, but not all, and none of the figures have been independently verified. Astra and Opus 5.5 still lead on some coding-agent benchmarks.
 
 **How much does Gemini 4 Argon cost?**
-Through November 30, 2026, $2 per million input tokens and $10 per million output tokens, with cached input at $0.10. From December 1, $4 and $20, with cached input at $0.20.
+Since December 1, 2026, $4 per million input tokens and $20 per million output tokens, with cached input at $0.20. The introductory price of $2 and $10 (cached $0.10) ended on November 30.
 
 **What is the Gemini 4 Argon API model ID?**
 `gemini-4-argon`, according to Google's documentation.
