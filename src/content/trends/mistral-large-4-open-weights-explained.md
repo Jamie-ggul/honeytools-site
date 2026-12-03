@@ -85,6 +85,8 @@ Meta's [Muse Spark Open](/trends/muse-spark-open-explained/), released two weeks
 
 On paper, Mistral Large 4 is cheaper to call through an API and slightly easier to fit on rented hardware. Which one is better for your tasks is something only your own testing will tell you.
 
+Amazon released its own open-weights coding model in December; see our [Amazon Ergo explainer](/trends/amazon-ergo-explained/) for how it compares on price and license.
+
 ## Who Should Care
 
 - **Developers using it through an API:** the price is low for a frontier-class open model, and it's also available on OpenRouter and Microsoft Foundry if you'd rather not sign up with Mistral directly.
