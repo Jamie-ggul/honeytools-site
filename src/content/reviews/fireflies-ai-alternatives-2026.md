@@ -21,7 +21,7 @@ Fireflies is a strong generalist — broad language support, wide integrations, 
 
 ## The Alternatives
 
-**Fathom** — the strongest option if budget is the real constraint. Its free plan includes unlimited recordings and AI summaries for individual use, which is unusually generous compared to the storage-capped free tiers most competitors (Fireflies included) offer. Team plan starts around $15/seat/month, Business around $25/seat/month. Worth it if you're a solo user or very small team that doesn't need CRM integrations or team-wide analytics.
+**Fathom** — the strongest option if budget is the real constraint. Its free plan includes unlimited recordings and AI summaries for individual use, which is unusually generous compared to the storage-capped free tiers most competitors (Fireflies included) offer. Team plan starts around $15/seat/month, Business around $25/seat/month. Worth it if you're a solo user or very small team that doesn't need CRM integrations or team-wide analytics. For a plan-by-plan breakdown, see our [Fireflies vs. Fathom comparison](/reviews/fireflies-ai-vs-fathom-2026/).
 
 **tl;dv** — splits cleanly into a real free tier and a sales-heavy paid side. Free gives unlimited recordings in 30+ languages, but caps you at 10 AI summaries for the *lifetime* of the account and auto-deletes recordings after 3 months — worth knowing before you lean on it long-term. Pro runs about $18/seat/month (annual), and Business (~$59/seat/month annual) adds native Salesforce/HubSpot sync and sales coaching tools similar to what Fireflies' Sales Suite offers. Worth it if you want to trial a generous free tier first and only pay once you hit a real limit.
 
