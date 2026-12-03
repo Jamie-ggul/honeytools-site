@@ -2,11 +2,13 @@
 title: "GPT-6 Astra Explained: Release Date, Pricing, Benchmarks, and What It Can Actually Do"
 description: "OpenAI's new flagship model can now use a computer on your behalf and helped produce new math proofs — but it also triggered OpenAI's highest internal safety threshold. Here's what GPT-6 Astra actually is, in plain terms."
 pubDate: 2026-09-27
-updatedDate: 2026-11-24
+updatedDate: 2026-12-03
 tags: ["AI Trends", "OpenAI", "GPT-6", "AI Models"]
 mainKeyword: "GPT-6 Astra"
 draft: false
 ---
+
+**Update, December 3, 2026:** If you use GPT-6.2 inside a ChatGPT or Codex subscription, your plan now runs out sooner. On November 26, OpenAI said a launch billing bug had under-counted GPT-6.2 usage, and that after the fix you'll hit limits about 40% faster on GPT-6.2 Astra and 25% faster on Sol than in launch week. API per-token prices didn't change. Details in the new section below.
 
 **Update, November 24, 2026:** On November 17, OpenAI released **GPT-6.2 Astra** and **GPT-6.2 Sol**. GPT-6.2 Astra is the new flagship and costs 20% less than GPT-6 Astra in the API ($8 input / $40 output per million tokens, with cached input down from $1.00 to $0.40, per OpenAI's model page). GPT-6.2 Sol replaces GPT-6.1 Sol at the same $2 / $10 price. We've added a section on what changed below; the rest of this post still describes the original GPT-6 Astra launch.
 
@@ -64,6 +66,17 @@ What else has been reported from OpenAI's announcement (we couldn't open the lau
 - **Safety classification:** Reports say OpenAI rated both models at its "Critical" cybersecurity threshold under its Preparedness Framework, and that GPT-6.2 Astra is the first externally deployed model it judged to meet the "High" threshold for AI self-improvement.
 - **No GPT-6.1 Astra:** Coverage notes OpenAI cancelled a GPT-6.1 Astra before release in late September, so GPT-6.2 Astra is the direct successor to GPT-6 Astra.
 
+### November 26: GPT-6.2 usage limits in ChatGPT and Codex
+
+A week after launch, OpenAI's Thibault Sottiaux, who works on Codex and ChatGPT, said on X that a billing mistake at launch had wrongly discounted GPT-6.2 Astra and Sol usage for most subscribers. What's been reported from that post:
+
+- **Limits arrive sooner:** compared with launch week, subscribers will reach plan limits about **40% faster on GPT-6.2 Astra** and **25% faster on GPT-6.2 Sol**. Other models' usage counting didn't change.
+- **Still better than the old models:** OpenAI says both should still go further per plan than GPT-6 Astra and GPT-6.1 Sol did.
+- **No back-charge, one reset:** OpenAI isn't charging for the past difference, and reports say Go, Plus, Pro and Business subscribers get one banked usage reset.
+- **API prices are unaffected:** this is about subscription allowances in ChatGPT and Codex, not the per-token API prices in the table above.
+
+Separately, coverage of a new OpenAI help article says that from December, Plus, Pro and Business plans share one usage allowance across ChatGPT and Codex. If you lean on Codex heavily, that's worth checking in your plan's usage page.
+
 If you're on GPT-6 Astra through the API, the practical takeaway is simple: GPT-6.2 Astra costs less per token, so it's worth testing before your next billing cycle. You can compare the two (and Claude and Gemini) with your own token mix in our [LLM API cost calculator](/tools/llm-api-cost-calculator/).
 
 ## Pricing — Two Different Ways to Buy It
@@ -86,6 +99,9 @@ If you're an individual ChatGPT subscriber, Astra is likely already included in 
 
 ## FAQ
 
+**Why am I hitting GPT-6.2 limits faster in ChatGPT?**
+OpenAI said on November 26 that a launch billing bug under-counted GPT-6.2 usage. After the fix, subscribers reach limits about 40% faster on GPT-6.2 Astra and 25% faster on Sol than in launch week. API prices didn't change.
+
 **What is GPT-6.2 Astra?**
 OpenAI's newer flagship, released November 17, 2026. It costs $8 per million input tokens and $40 per million output tokens in the API, 20% less than GPT-6 Astra, and comes with GPT-6.2 Sol ($2 / $10) for everyday work.
 
@@ -102,4 +118,4 @@ If you're on a ChatGPT Plus, Pro, Business, or Enterprise plan, or accessing it 
 
 Astra is a real jump on the benchmarks that matter most for agentic, computer-operating AI — not just another round of "slightly better at trivia." The computer-use numbers in particular are the part worth paying attention to if you're thinking about where AI-driven automation is heading next. The cybersecurity threshold is the part worth watching rather than worrying about immediately — it's a signal about where frontier models are headed generally, more than a reason to avoid Astra specifically.
 
-Sources: [OpenAI GPT-6.2 Astra model page](https://developers.openai.com/api/docs/models/gpt-6.2-astra) and [GPT-6.2 Sol model page](https://developers.openai.com/api/docs/models/gpt-6.2-sol) (checked Nov 24, 2026), [Let's Data Science on the GPT-6.2 announcement](https://letsdatascience.com/news/openai-launches-gpt-62-astra-frontier-model-and-gpt-62-sol-ccad09ba), [GCN](https://gcn.com/?p=23366), [Digital Trends](https://www.digitaltrends.com/computing/openai-gpt-6-2-astra-sol-launch/), [OpenAI](https://openai.com/index/gpt-6-astra/), [Artificial Analysis](https://artificialanalysis.ai/models/releases/gpt-6-astra), [Microsoft Azure / Foundry via StorageReview](https://www.storagereview.com/news/openai-gpt-6-astra-launches-in-microsoft-foundry-with-agentic-execution-and-computer-use), [TechCrunch](https://techcrunch.com/2026/09/03/openai-launches-astra-its-powerful-and-controversial-new-model/)
+Sources: [BleepingComputer on the GPT-6.2 usage fix](https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/), [TechRadar](https://www.techradar.com/ai-platforms-assistants/chatgpt/weve-fixed-this-now-so-the-same-work-will-use-more-of-your-plans-usage-allowance-openai-admits-it-made-a-mistake-when-launching-gpt-6-2-and-now-paying-chatgpt-users-could-hit-their-usage-limits-up-to-40-percent-faster), [InfoWorld](https://www.infoworld.com/article/4253883/openais-gpt-6-2-correction-means-you-get-less-ai-for-the-same-fee.html), [OpenAI GPT-6.2 Astra model page](https://developers.openai.com/api/docs/models/gpt-6.2-astra) and [GPT-6.2 Sol model page](https://developers.openai.com/api/docs/models/gpt-6.2-sol) (checked Nov 24, 2026), [Let's Data Science on the GPT-6.2 announcement](https://letsdatascience.com/news/openai-launches-gpt-62-astra-frontier-model-and-gpt-62-sol-ccad09ba), [GCN](https://gcn.com/?p=23366), [Digital Trends](https://www.digitaltrends.com/computing/openai-gpt-6-2-astra-sol-launch/), [OpenAI](https://openai.com/index/gpt-6-astra/), [Artificial Analysis](https://artificialanalysis.ai/models/releases/gpt-6-astra), [Microsoft Azure / Foundry via StorageReview](https://www.storagereview.com/news/openai-gpt-6-astra-launches-in-microsoft-foundry-with-agentic-execution-and-computer-use), [TechCrunch](https://techcrunch.com/2026/09/03/openai-launches-astra-its-powerful-and-controversial-new-model/)
