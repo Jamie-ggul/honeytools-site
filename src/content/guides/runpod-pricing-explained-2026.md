@@ -2,6 +2,7 @@
 title: "Runpod Pricing Explained (2026): Pods vs. Serverless, Storage, and the Costs People Miss"
 description: "How Runpod actually bills you in 2026: GPU Pod hourly rates, Secure vs. Community Cloud, Serverless per-second billing, storage fees, and the credit rules that can stop a Pod mid-run."
 pubDate: 2026-11-15
+updatedDate: 2026-12-09
 tags: ["GPU Rental", "Runpod", "Pricing", "AI Hardware"]
 affiliate: true
 draft: false
@@ -11,7 +12,7 @@ draft: false
 
 ## A Quick Note on How This Was Put Together
 
-This is a research guide, not a hands-on test. Every price and rule below comes from Runpod's [pricing page](https://www.runpod.io/pricing) (which said "Updated November 12, 2026" when we checked) and its documentation on [Pod pricing](https://docs.runpod.io/pods/pricing), [Serverless pricing](https://docs.runpod.io/serverless/pricing), [billing](https://docs.runpod.io/accounts-billing/billing), and [choosing a Pod](https://docs.runpod.io/pods/choose-a-pod), all checked on **November 15, 2026**. GPU prices move often, so treat the numbers as a snapshot and confirm them before you budget. The example calculations are ours and are labeled as estimates.
+This is a research guide, not a hands-on test. Every price and rule below comes from Runpod's [pricing page](https://www.runpod.io/pricing) (which said "Updated November 12, 2026" when we checked) and its documentation on [Pod pricing](https://docs.runpod.io/pods/pricing), [Serverless pricing](https://docs.runpod.io/serverless/pricing), [billing](https://docs.runpod.io/accounts-billing/billing), and [choosing a Pod](https://docs.runpod.io/pods/choose-a-pod), all checked on **November 15, 2026**. *Update, December 9, 2026:* we rechecked the pricing page (now labeled "Updated December 3, 2026"). The B200 rose from $7.99 to $8.99 an hour and the B300 from $8.99 to $9.29; the other prices in the table below are unchanged. The page also no longer lists Community Cloud "from" prices, so we've revised that section. GPU prices move often, so treat the numbers as a snapshot and confirm them before you budget. The example calculations are ours and are labeled as estimates.
 
 **About the link in this guide:** the Runpod link near the end is a referral link. Per Runpod's [referral program page](https://www.runpod.io/referral-program), when a new user signs up through a referral link and spends $10, both the new user and the referrer get a random credit between $5 and $500 (credits expire after 90 days), and the referrer earns 3% of the new user's Pod spend and 5% of their Serverless spend for the first six months. It doesn't change what you pay.
 
@@ -43,8 +44,8 @@ Here's a selection from Runpod's pricing page, which lists one on-demand hourly 
 | H100 PCIe | 80 GB | $2.89 |
 | H100 SXM | 80 GB | $4.39 |
 | H200 | 141 GB | $5.29 |
-| B200 | 180 GB | $7.99 |
-| B300 | 288 GB | $8.99 |
+| B200 | 180 GB | $8.99 |
+| B300 | 288 GB | $9.29 |
 
 A few things the table doesn't tell you:
 
@@ -55,17 +56,9 @@ A few things the table doesn't tell you:
 
 Runpod has two tiers. Its "Choose a Pod" docs describe **Secure Cloud** as running in "T3/T4 data centers" with "High redundancy," best for "Production, sensitive data." **Community Cloud** runs on "Peer-to-peer providers" with "Variable" reliability, aimed at "Cost-sensitive workloads."
 
-The price gap can be large. The pricing page's FAQ lists Community Cloud rates "from" these amounts:
+On pricing: when we first checked in November, the pricing page's FAQ listed Community Cloud rates "from" amounts roughly 30–45% below Secure Cloud on the H100, A100, and H200. When we rechecked on December 9, 2026, the page no longer showed those "from" prices, and its FAQ answers describe the listed rates as Secure Cloud prices. We don't have a current Community Cloud price to quote, so check the Community Cloud tab on the Deploy screen if you want to compare.
 
-| GPU | Secure Cloud (pricing table) | Community Cloud ("from") |
-|---|---|---|
-| H100 SXM | $4.39 | $2.69 |
-| H100 PCIe | $2.89 | $1.99 |
-| A100 SXM | $2.19 | $1.39 |
-| A100 PCIe | $2.09 | $1.19 |
-| H200 | $5.29 | $3.59 |
-
-That's roughly 30–45% less on these GPUs, by our arithmetic. Two caveats: these are starting prices, not guaranteed rates, and the same docs page says Runpod "is no longer accepting new hosts for Community Cloud," while existing Community Cloud resources remain available. For anything sensitive or production-facing, Runpod's own docs point you to Secure Cloud.
+The same docs page also says Runpod "is no longer accepting new hosts for Community Cloud," while existing Community Cloud resources remain available. For anything sensitive or production-facing, Runpod's own docs point you to Secure Cloud.
 
 ## Serverless Prices and How Billing Works
 
@@ -140,7 +133,7 @@ You can create an account through our referral link: <a href="https://runpod.io?
 By the second for Pod compute and container/volume disks; network volumes are billed hourly. Serverless is billed from worker start to full stop, rounded up to the nearest second.
 
 **Is Community Cloud cheaper than Secure Cloud?**
-Usually, yes. The pricing page lists Community Cloud "from" rates roughly 30–45% below Secure Cloud on the H100, A100, and H200. Community Cloud has "Variable" reliability per Runpod's docs, and Runpod isn't accepting new Community Cloud hosts.
+It has historically been cheaper: in November the pricing page listed Community Cloud "from" rates roughly 30–45% below Secure Cloud on the H100, A100, and H200. As of December 9, 2026, the page no longer shows those rates, so compare the live prices on the Deploy screen. Community Cloud has "Variable" reliability per Runpod's docs, and Runpod isn't accepting new Community Cloud hosts.
 
 **Does Runpod charge for data transfer?**
 No. Runpod's docs say there are no fees for data ingress or egress.
@@ -155,4 +148,4 @@ We've created an account and looked at the deploy screen (see our [GPU rental gu
 
 Runpod's pricing is easy to read once you separate the three meters: GPU time, storage, and your prepaid balance. The GPU rate is the number everyone compares, but the stopped-volume charge and the $0-balance rule are what tend to surprise people. Start small, keep weights on a network volume, and delete what you're not using.
 
-Sources: [Runpod pricing](https://www.runpod.io/pricing), [Runpod docs: Pod pricing](https://docs.runpod.io/pods/pricing), [Runpod docs: Serverless pricing](https://docs.runpod.io/serverless/pricing), [Runpod docs: Billing](https://docs.runpod.io/accounts-billing/billing), [Runpod docs: Choose a Pod](https://docs.runpod.io/pods/choose-a-pod), [Runpod referral program](https://www.runpod.io/referral-program) — all checked November 15, 2026.
+Sources: [Runpod pricing](https://www.runpod.io/pricing), [Runpod docs: Pod pricing](https://docs.runpod.io/pods/pricing), [Runpod docs: Serverless pricing](https://docs.runpod.io/serverless/pricing), [Runpod docs: Billing](https://docs.runpod.io/accounts-billing/billing), [Runpod docs: Choose a Pod](https://docs.runpod.io/pods/choose-a-pod), [Runpod referral program](https://www.runpod.io/referral-program) — all checked November 15, 2026. Pricing page rechecked December 9, 2026.

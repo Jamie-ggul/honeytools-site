@@ -2,7 +2,7 @@
 title: "Rent a GPU to Run a Giant Open Model? What It Costs and When It's Worth It"
 description: "Running a model like Muse Spark Open takes roughly 700 GB of GPU memory. Here's what renting that on Runpod costs per hour, how it compares with a hosted API, and who should skip renting entirely."
 pubDate: 2026-10-24
-updatedDate: 2026-11-15
+updatedDate: 2026-12-09
 tags: ["AI Hardware", "Local AI", "GPU Rental", "Open Source AI"]
 affiliate: true
 draft: false
@@ -24,12 +24,12 @@ That's why single consumer GPUs are out. An RTX 4090 has 24 GB; even an 80 GB H1
 
 ## What It Costs on Runpod
 
-Runpod's pricing page lists on-demand prices per GPU per hour (checked November 15, 2026; several were raised since we first published on October 24). These are the Secure Cloud rates; for Community Cloud, storage, and billing details, see our [Runpod pricing guide](/guides/runpod-pricing-explained-2026/). For the GPUs relevant to a model this size:
+Runpod's pricing page lists on-demand prices per GPU per hour (checked November 15, 2026, and rechecked December 9, 2026, when the B200 rose from $7.99 to $8.99; several others were raised since we first published on October 24). These are the Secure Cloud rates; for Community Cloud, storage, and billing details, see our [Runpod pricing guide](/guides/runpod-pricing-explained-2026/). For the GPUs relevant to a model this size:
 
 | GPU | Memory each | Price per GPU per hour |
 |---|---|---|
 | H200 | 141 GB | $5.29 |
-| B200 | 180 GB | $7.99 |
+| B200 | 180 GB | $8.99 |
 | H100 SXM | 80 GB | $4.39 |
 | A100 SXM | 80 GB | $2.19 |
 | A100 PCIe | 80 GB | $2.09 |
@@ -42,9 +42,9 @@ Putting those together for Muse Spark Open, using Meta's stated requirement:
 |---|---|---|
 | 8 × H200 (the configuration Meta cites) | 1,128 GB | $42.32 |
 | 7 × H200 (the most the Deploy a Pod screen offered on Oct. 24) | 987 GB | $37.03 |
-| 4 × B200 (our arithmetic, not a Meta recommendation) | 720 GB | $31.96 |
+| 4 × B200 (our arithmetic, not a Meta recommendation) | 720 GB | $35.96 |
 
-The B200 line only just clears the 700 GB minimum, leaves almost no room for long-context cache, and B200 isn't the same chip as the "Blackwell Ultra" Meta mentions, so treat it as a lower bound rather than a tested option. Availability matters as much as price. Runpod's pricing and documentation pages don't state a maximum number of GPUs per Pod, but the Deploy a Pod screen shows how many are free at that moment, and on October 24 it listed H200 SXM at up to 7 per Pod, B200 at up to 3, H100 SXM at up to 8, and the Blackwell Ultra-class B300 (288 GB, $8.99 an hour) at 1. Those counts change constantly, so an 8-GPU H200 Pod may or may not be available when you look. Seven H200s total 987 GB, comfortably above Meta's 700 GB minimum though below the eight Meta mentions, and we don't know how the model performs on seven. Eight H100s would total only 640 GB, which falls short. Runpod also sells multi-node Clusters, which its pricing page says scale up to 64 GPUs, for larger needs.
+The B200 line only just clears the 700 GB minimum, leaves almost no room for long-context cache, and B200 isn't the same chip as the "Blackwell Ultra" Meta mentions, so treat it as a lower bound rather than a tested option. Availability matters as much as price. Runpod's pricing and documentation pages don't state a maximum number of GPUs per Pod, but the Deploy a Pod screen shows how many are free at that moment, and on October 24 it listed H200 SXM at up to 7 per Pod, B200 at up to 3, H100 SXM at up to 8, and the Blackwell Ultra-class B300 (288 GB, $9.29 an hour as of December 9, 2026) at 1. Those counts change constantly, so an 8-GPU H200 Pod may or may not be available when you look. Seven H200s total 987 GB, comfortably above Meta's 700 GB minimum though below the eight Meta mentions, and we don't know how the model performs on seven. Eight H100s would total only 640 GB, which falls short. Runpod also sells multi-node Clusters, which its pricing page says scale up to 64 GPUs, for larger needs.
 
 A few cost details from Runpod's documentation:
 

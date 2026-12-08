@@ -2,6 +2,7 @@
 title: "Mistral Large 4 Open Weights Explained: License, Hardware, API Price, and Who Should Self-Host"
 description: "Mistral released the weights for Mistral Large 4 ('Le Chonk'), a 1-trillion-parameter model, on October 29. Here's what the modified MIT license allows, how much GPU memory it needs, what it costs to rent versus use the API, and how it compares with Muse Spark Open."
 pubDate: 2026-11-15
+updatedDate: 2026-12-09
 tags: ["AI Trends", "Mistral", "Open Source AI", "Local AI"]
 mainKeyword: "Mistral Large 4"
 draft: false
@@ -42,13 +43,13 @@ All of the experts have to sit in GPU memory even though only a fraction run for
 - **FP8 on 8 GPUs** (tensor parallel 8). The FP8 weights are about 1,061 GB, or roughly 133 GB per GPU before any room for the context cache, so this realistically means 141 GB H200s or larger, and even eight H200s (1,128 GB) leave little headroom.
 - **NVFP4 on 4 Blackwell GPUs** (or 8 GPUs with tensor parallel 8). The 4-bit checkpoint is about 610 GB, which fits on four 180 GB B200s (720 GB).
 
-Here's what those setups would cost to rent on Runpod at its listed on-demand prices (checked November 15, 2026; our arithmetic):
+Here's what those setups would cost to rent on Runpod at its listed on-demand prices (checked November 15, 2026, and updated December 9, 2026, after the B200 rose from $7.99 to $8.99 an hour; our arithmetic):
 
 | Setup | GPU memory | Approx. cost per hour |
 |---|---|---|
-| 4 × B200, NVFP4 checkpoint | 720 GB | $31.96 |
+| 4 × B200, NVFP4 checkpoint | 720 GB | $35.96 |
 | 8 × H200, FP8 checkpoint (tight fit) | 1,128 GB | $42.32 |
-| 8 × B200, FP8 checkpoint | 1,440 GB | $63.92 |
+| 8 × B200, FP8 checkpoint | 1,440 GB | $71.92 |
 
 Storage for the weights and the time to download 610 GB to 1 TB come on top of that. Our guide to [renting a GPU to run a giant open model](/guides/rent-gpu-to-run-open-models/) walks through those hidden costs, and our [Runpod pricing guide](/guides/runpod-pricing-explained-2026/) covers billing and storage in detail.
 
@@ -56,7 +57,7 @@ Storage for the weights and the time to download 610 GB to 1 TB come on top of t
 
 Mistral lists API pricing for `mistral-large-4` at $0.70 per million input tokens, $0.07 for cached input, and $2.10 per million output tokens. Assume four input tokens for every output token: the blended price is (4 × $0.70 + $2.10) ÷ 5 = $0.98 per million tokens.
 
-Divide the cheapest rental above ($31.96 an hour for four B200s) by $0.98 and you get about 32.6 million tokens an hour, or roughly 9,000 tokens per second, sustained for every hour you pay for. Unless your workload can keep a rented server that busy around the clock, the API is cheaper. For comparison, the same math for Muse Spark Open came out around 23 million tokens an hour, because its hosted price is higher. You can plug in your own token mix with our [LLM API cost calculator](/tools/llm-api-cost-calculator/).
+Divide the cheapest rental above ($35.96 an hour for four B200s) by $0.98 and you get about 36.7 million tokens an hour, or roughly 10,200 tokens per second, sustained for every hour you pay for. Unless your workload can keep a rented server that busy around the clock, the API is cheaper. For comparison, the same math for Muse Spark Open came out around 23 million tokens an hour, because its hosted price is higher. You can plug in your own token mix with our [LLM API cost calculator](/tools/llm-api-cost-calculator/).
 
 That doesn't make the weights pointless. Self-hosting makes sense when data can't leave your infrastructure, when you want to fine-tune the model on private data, or when you need a fixed model version that won't change under you.
 
