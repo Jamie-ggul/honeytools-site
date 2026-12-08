@@ -2,12 +2,13 @@
 title: "Runpod vs. Vast.ai (2026): Pricing Models, Reliability, and Which One Fits Your Workload"
 description: "Runpod lists fixed hourly GPU prices; Vast.ai is a marketplace where hosts set their own. Here's how the two bill compute, storage, and bandwidth in 2026, what happens when your balance hits $0, and who each one suits."
 pubDate: 2026-11-24
+updatedDate: 2026-12-09
 tags: ["GPU Rental", "Runpod", "Vast.ai", "Comparison", "AI Hardware"]
 affiliate: true
 draft: false
 ---
 
-**TL;DR:** Runpod and Vast.ai both rent you GPUs by the second, but they price them in different ways. **Runpod** publishes one list price per GPU for its Secure Cloud (an RTX 4090 is $0.89 an hour and an H100 SXM is $4.39 on its pricing page as of November 24, 2026), plus cheaper "from" rates on its Community Cloud. **Vast.ai** is a marketplace: individual hosts set their own prices, which "fluctuate based on real-time supply and demand," and you can bid on interruptible instances that Vast says are often 50%+ cheaper than on-demand. The trade-off is predictability. Runpod is easier to budget and has a managed Serverless product with its own pricing; Vast.ai can be cheaper if you're willing to compare offers, check host reliability, and build checkpointing into your jobs. Both charge for storage even when an instance is stopped, so the "delete what you're done with" rule applies to both.
+**TL;DR:** Runpod and Vast.ai both rent you GPUs by the second, but they price them in different ways. **Runpod** publishes one list price per GPU for its Secure Cloud (an RTX 4090 is $0.89 an hour and an H100 SXM is $4.39 on its pricing page as of November 24, 2026). **Vast.ai** is a marketplace: individual hosts set their own prices, which "fluctuate based on real-time supply and demand," and you can bid on interruptible instances that Vast says are often 50%+ cheaper than on-demand. The trade-off is predictability. Runpod is easier to budget and has a managed Serverless product with its own pricing; Vast.ai can be cheaper if you're willing to compare offers, check host reliability, and build checkpointing into your jobs. Both charge for storage even when an instance is stopped, so the "delete what you're done with" rule applies to both.
 
 ## A Quick Note on How This Was Put Together
 
@@ -26,7 +27,7 @@ One limitation up front: Vast.ai's pricing page shows a live price grid that loa
 |---|---|---|
 | How prices are set | Runpod publishes list prices per GPU | Each host sets its own price; marketplace |
 | Billing granularity | Per second | Per second ("No minimum hours, no rounding up") |
-| Cheapest tier | Community Cloud ("from" prices) | Interruptible (bid-based, "50%+ cheaper") |
+| Cheapest tier | Cheapest GPU on the list (no published Community Cloud prices as of Dec. 9) | Interruptible (bid-based, "50%+ cheaper") |
 | Can your instance be taken away? | Not on on-demand Pods | Interruptible instances can be paused if outbid or if someone requests on-demand |
 | Longer-term discount | Reserved clusters via sales | Reserved instances, "up to 50%" off for 1, 3, or 6 month terms |
 | Storage while stopped | Volume disk billed at a higher rate ($0.20 vs $0.10/GB/month) | Billed "regardless of running state" |
@@ -50,7 +51,7 @@ Runpod's pricing page lists a single on-demand hourly price per GPU in its Pods 
 | H100 SXM | 80 GB | $4.39 |
 | H200 | 141 GB | $5.29 |
 
-The page's FAQ also lists **Community Cloud** rates "from" lower amounts: for example, an H100 SXM from $2.69 (vs. $4.39), an A100 PCIe from $1.19 (vs. $2.09), and an H200 from $3.59 (vs. $5.29). Community Cloud runs on third-party providers with variable reliability, and Runpod's docs (as of our November 15 check) said it was no longer accepting new Community Cloud hosts. These are starting prices, not guarantees. Our [Runpod pricing guide](/guides/runpod-pricing-explained-2026/) covers the Secure vs. Community trade-off in more detail.
+When we first checked, the page's FAQ also listed lower **Community Cloud** "from" rates. On December 9, 2026, the pricing page no longer showed them, and its FAQ describes the listed rates as Secure Cloud prices, so we've removed those numbers. Community Cloud runs on third-party providers with variable reliability, and Runpod's docs (as of our November 15 check) said it was no longer accepting new Community Cloud hosts. Our [Runpod pricing guide](/guides/runpod-pricing-explained-2026/) covers the Secure vs. Community trade-off in more detail.
 
 ### Vast.ai: a marketplace
 
@@ -149,4 +150,4 @@ No. This guide compares the two platforms' published pricing and documentation. 
 
 The real difference isn't a price per hour; it's how the price is set. Runpod gives you a list you can budget from. Vast.ai gives you a market where you can find lower prices if you do the comparing and accept the trade-offs in reliability and interruption.
 
-Sources: [Runpod pricing](https://www.runpod.io/pricing) (checked November 24, 2026), [Runpod referral program](https://www.runpod.io/referral-program), [Vast.ai pricing docs](https://docs.vast.ai/documentation/instances/pricing), [Vast.ai instance types](https://docs.vast.ai/guides/instances/choosing/instance-types), [Vast.ai pricing page](https://vast.ai/pricing) (all Vast.ai pages checked November 24, 2026). Runpod billing rules, storage-while-stopped behavior, and the no-transfer-fee policy are from Runpod's docs as checked November 15, 2026, and summarized in our [Runpod pricing guide](/guides/runpod-pricing-explained-2026/).
+Sources: [Runpod pricing](https://www.runpod.io/pricing) (checked November 24, 2026; Community Cloud note updated December 9, 2026), [Runpod referral program](https://www.runpod.io/referral-program), [Vast.ai pricing docs](https://docs.vast.ai/documentation/instances/pricing), [Vast.ai instance types](https://docs.vast.ai/guides/instances/choosing/instance-types), [Vast.ai pricing page](https://vast.ai/pricing) (all Vast.ai pages checked November 24, 2026). Runpod billing rules, storage-while-stopped behavior, and the no-transfer-fee policy are from Runpod's docs as checked November 15, 2026, and summarized in our [Runpod pricing guide](/guides/runpod-pricing-explained-2026/).
