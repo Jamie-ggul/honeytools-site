@@ -76,4 +76,6 @@ Not by default for ChatGPT and Codex. API customers anywhere can opt in.
 
 Text watermarking is a transparency tool for the EU's new rules, not a reliable way to tell human writing from AI writing. OpenAI is upfront about its limits, and the numbers back that up: it works well on longer, unedited text and degrades quickly otherwise. The useful way to read this news is as a sign of where regulation is heading, and a reminder that being honest about how you use AI tools matters more than any detector.
 
+Related: Google's image model takes a similar approach for pictures. See [Nano Banana 3 explained](/trends/nano-banana-3-explained/) for how SynthID and C2PA credentials are attached to every image.
+
 Sources: [9to5Mac](https://9to5mac.com/2026/10/05/openai-details-new-text-watermarking-system-for-chatgpt-codex-and-the-api/), [The Next Web](https://thenextweb.com/news/openai-text-watermarking-chatgpt-codex-eu-ai-act), [TechRepublic](https://www.techrepublic.com/article/news-openai-chatgpt-codex-watermark-emea-eu/), [Interesting Engineering](https://interestingengineering.com/ai-robotics/openai-chatgpt-invisible-watermarks-eu)
