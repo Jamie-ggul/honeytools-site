@@ -3,6 +3,7 @@ title: "Fireflies.ai Pricing 2026: Free vs. Pro vs. Business — Which Plan Do Y
 description: "A breakdown of Fireflies.ai's pricing in 2026 — including the monthly-vs-annual gap that's easy to miss on the plans page — and which tier actually fits different team sizes."
 tool: "Fireflies.ai"
 pubDate: 2026-08-25
+updatedDate: 2026-12-16
 tags: ["Fireflies.ai", "Pricing", "Fireflies Pro", "Fireflies Business"]
 affiliateUrl: "https://fireflies.ai/?fpr=honeytools"
 affiliateApproved: true
@@ -17,7 +18,7 @@ Same as the [Fireflies.ai review](/reviews/fireflies-ai-review-2026/), this is b
 
 ## Fireflies.ai Free: What You Actually Get
 
-The free plan isn't a time-limited trial — it's a permanent tier. It includes unlimited transcription and unlimited AI summaries, which is more generous than it sounds, since some competitors gate transcription itself behind a paywall. The catch is storage: 400 minutes **per team**, not per person. Video recording isn't included on free at all — audio transcription only.
+The free plan isn't a time-limited trial — it's a permanent tier. It includes unlimited transcription and a limited number of AI summaries (the pricing page lists summaries as "Limited" on Free and "Unlimited" from Pro up), which is more generous than it sounds, since some competitors gate transcription itself behind a paywall. The catch is storage: 400 minutes **per team**, not per person. Video recording isn't included on free at all — audio transcription only.
 
 That "per team" detail matters more than it looks. If you're the only one using Fireflies, 400 minutes covers a handful of meetings a month. If three or four teammates are all recording their own calls into the same team, that same 400-minute pool empties out fast — often within the first couple of weeks.
 
@@ -27,7 +28,8 @@ Pro adds:
 
 - 8,000 minutes of storage per seat (a big jump from the shared 400-minute pool)
 - Video recording, capped at 2 hours per meeting
-- 30 AI credits instead of 20
+- Unlimited AI summaries (Free lists them as "Limited")
+- 20 AI credits, the same allowance as Free (Business includes 30, Enterprise 50); see our [Fireflies AI credits guide](/reviews/fireflies-ai-credits-explained-2026/) for what uses them
 - A personal AI assistant, email assistant, and voice agent features
 
 This is the tier that makes sense once storage — not features — becomes the actual blocker on free. Pro is also where the pricing page starts listing "Unlimited integrations"; our [Fireflies integrations guide](/reviews/fireflies-ai-integrations-2026/) covers what that means in practice.
@@ -53,7 +55,7 @@ Enterprise, notably, skips this entirely — it's **annual billing only**, no mo
 
 ## Is Free Enough?
 
-For a single person testing whether an AI notetaker fits their workflow at all, yes — the free tier's unlimited transcription and summaries are enough to get a real sense of it, as long as you're mindful of the 400-minute team pool. For any team where more than one or two people are recording regularly, free empties out quickly enough that it functions more like an extended trial than a long-term plan, even though it's not technically time-limited.
+For a single person testing whether an AI notetaker fits their workflow at all, yes — the free tier's unlimited transcription and limited AI summaries are enough to get a real sense of it, as long as you're mindful of the 400-minute team pool. For any team where more than one or two people are recording regularly, free empties out quickly enough that it functions more like an extended trial than a long-term plan, even though it's not technically time-limited.
 
 ## Fireflies.ai Business and Enterprise (Briefly)
 
@@ -66,7 +68,7 @@ Above Business, Enterprise adds SSO, SCIM provisioning, HIPAA compliance, audit 
 | Free | $0 | $0 | 400 min/team, no video |
 | Pro | $18/seat/mo | $10/seat/mo | 8,000 min/seat, video (2h cap) |
 | Business | $29/seat/mo | $19/seat/mo | Unlimited, video (3h cap) |
-| Enterprise | Not available | $39/seat/mo | Unlimited + unlimited recording |
+| Enterprise | Not available | $39/seat/mo | Unlimited, video (4h cap) |
 
 ## FAQ
 
@@ -74,7 +76,7 @@ Above Business, Enterprise adds SSO, SCIM provisioning, HIPAA compliance, audit 
 It's genuinely permanent, not time-limited — but the shared 400-minutes-per-team cap means it behaves like a trial for any team beyond a single regular user.
 
 **Does the AI credit limit affect the summaries I get after every meeting?**
-Fireflies advertises "unlimited AI summaries" across all plans — the AI credits are a separate allowance tied to other AI features (like the assistant tools), not the core post-meeting summary.
+The pricing page lists AI summaries as "Limited" on Free and "Unlimited" on Pro, Business and Enterprise. AI credits are a separate allowance (20 on Free and Pro, 30 on Business, 50 on Enterprise) used by other AI features, like the assistants and Voice Agents. Our [Fireflies AI credits guide](/reviews/fireflies-ai-credits-explained-2026/) covers what uses them and what extra credits cost.
 
 **Is it cheaper to pay monthly or annually?**
 Annually, by a wide margin — Pro is 80% more expensive per seat billed monthly ($18 vs. $10), and Business is about 53% more ($29 vs. $19). If you're fairly confident you'll keep using it, the annual commitment pays for itself quickly.
