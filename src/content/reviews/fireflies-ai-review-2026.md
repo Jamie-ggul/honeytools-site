@@ -3,6 +3,7 @@ title: "Fireflies.ai Review 2026: Is It Worth It for Your Meetings?"
 description: "An honest, research-based look at Fireflies.ai's AI meeting notetaker — what it actually does, real pricing, what users like and complain about, and how it stacks up against Otter.ai."
 tool: "Fireflies.ai"
 pubDate: 2026-08-25
+updatedDate: 2026-12-16
 tags: ["Fireflies.ai", "AI Meeting Assistant", "Meeting Notes", "Productivity Tools"]
 affiliateUrl: "https://fireflies.ai/?fpr=honeytools"
 affiliateApproved: true
@@ -32,11 +33,11 @@ For the full breakdown including the monthly-vs-annual pricing gap, see the [ded
 | Plan | Price (billed annually) | What you get |
 |---|---|---|
 | Free | $0 | 400 minutes of storage per team, 20 AI credits, no video recording |
-| Pro | $10/seat/mo | 8,000 minutes storage per seat, video recording (2-hour limit), 30 AI credits |
-| Business | $19/seat/mo | Unlimited storage, video recording (3-hour limit), conversation intelligence, multi-language mode |
-| Enterprise | $39/seat/mo | Unlimited storage & recording, SSO, SCIM, HIPAA compliance, dedicated account manager |
+| Pro | $10/seat/mo | 8,000 minutes storage per seat, video recording (2-hour limit), unlimited AI summaries, 20 AI credits |
+| Business | $19/seat/mo | Unlimited storage, video recording (3-hour limit), 30 AI credits, conversation intelligence, multi-language mode |
+| Enterprise | $39/seat/mo | Unlimited storage, video recording (4-hour limit), 50 AI credits, SSO, SCIM, HIPAA readiness with a BAA, dedicated account manager |
 
-All plans include unlimited transcription, unlimited AI summaries, and support for 100+ languages — the paid tiers mainly add storage limits, video recording, and team-level features rather than gating the core transcription itself. Monthly billing is available but costs noticeably more per seat than the annual price shown above.
+All plans include unlimited transcription and support for 100+ languages; AI summaries are "Limited" on Free and unlimited from Pro up (see our [AI credits guide](/reviews/fireflies-ai-credits-explained-2026/) for how credits work) — the paid tiers mainly add storage limits, video recording, and team-level features rather than gating the core transcription itself. Monthly billing is available but costs noticeably more per seat than the annual price shown above.
 
 The free plan's 400-minutes-per-team cap (not per person) is worth noting — for a team with several recurring meetings a week, that adds up fast and pushes you toward Pro pretty quickly.
 
