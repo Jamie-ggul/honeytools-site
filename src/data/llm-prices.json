@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-16",
   "currency": "USD",
   "unit": "per 1 million tokens",
   "models": [
@@ -285,6 +285,22 @@
         }
       ],
       "post": "/trends/gemini-4-argon-explained/"
+    },
+    {
+      "id": "amazon-ergo",
+      "name": "Amazon Ergo",
+      "vendor": "Amazon",
+      "input": 1.0,
+      "output": 3.0,
+      "cached": 0.03,
+      "note": "Amazon Bedrock price per AWS's Ergo page. 1M-token context window; no long-context surcharge listed. The weights are also open on Hugging Face.",
+      "sources": [
+        {
+          "label": "Amazon Ergo product page",
+          "url": "https://aws.amazon.com/ergo/"
+        }
+      ],
+      "post": "/trends/amazon-ergo-explained/"
     },
     {
       "id": "mistral-large-4",
