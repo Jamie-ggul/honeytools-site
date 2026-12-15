@@ -58,7 +58,7 @@ Two rows deserve attention. **Personal Assistant's Daily Digest and Meeting Prep
 
 ### How many credits does each action cost?
 
-Fireflies doesn't publish a fixed rate card. The help center says pricing is "dynamic" and charged per query: "Simpler requests may use fewer credits, while more complex requests may use more." The billing terms add that cost depends on the sources involved, how many meetings are analyzed, and complexity. The one concrete figure given is that Tasks pulling from multiple sources (meetings, Slack, email) cost "up to 1 credit per run."
+Fireflies doesn't publish a fixed rate card. The help center says pricing is "dynamic" and charged per query: "Simpler requests may use fewer credits, while more complex requests may use more." The billing terms add that cost depends on the sources involved, how many meetings are analyzed, and complexity. The only concrete figures we found: Tasks pulling from multiple sources (meetings, Slack, email) cost "up to 1 credit per run," and the usage dashboard article lists Voice Agents at 1 credit per minute.
 
 In practice, that means you can't calculate your monthly credit need from a spreadsheet in advance. You find out from the usage dashboard (see below).
 
