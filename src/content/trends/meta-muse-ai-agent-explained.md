@@ -86,4 +86,6 @@ Per Meta's announcement, sensitive actions like deleting files or sending messag
 
 Muse shows how quickly "AI agent on your computer" has moved from demo to mainstream download. The product is polished and clearly resonating, and the security story is a reminder that the more access you hand an agent, the more it matters when something goes wrong. If you try it, start with the free tier, grant permissions narrowly, and keep an eye on updates.
 
+Related: Google launched a free rival in four countries on December 14, 2026. See our [Gemini agent explainer](/trends/gemini-agent-explained/).
+
 Sources: [9to5Mac](https://9to5mac.com/2026/09/17/meta-ai-launches-muse-personal-agent-including-a-new-mobile-app-for-iphone/), [MarkTechPost](https://www.marktechpost.com/2026/09/19/meta-launches-muse-for-mac/), [Tech Insider](https://tech-insider.org/meta-muse-personal-ai-agent-launch-2026/), [TechRadar](https://www.techradar.com/pro/security/meta-muse-already-has-a-majorly-worrying-zero-day-security-issue), [InfoQ](https://www.infoq.com/news/2026/09/meta-muse-zeroday/), [NewsBytes](https://www.newsbytesapp.com/news/science/meta-s-muse-app-had-a-critical-0-day-vulnerability-fixed/story), [Techdirt](https://www.techdirt.com/2026/09/24/metas-ai-agent-muse-launches-with-nasty-zero-day-flaw-then-gets-blocked-by-amazon/)
