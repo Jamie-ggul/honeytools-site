@@ -11,7 +11,7 @@ draft: false
 
 ## A Quick Note on How This Was Put Together
 
-This is a research explainer, not a hands-on test. We haven't used the agent. Facts come from Google's official pages, checked December 18, 2026: the [launch post](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/), the [product page](https://gemini.google/overview/agent/), the [Gemini release notes](https://gemini.google/release-notes/), and the Gemini help pages listed at the end. Where Google's pages disagree, we say so. The phone call and purchase help pages we could read were copies from late November, before the agent launched, so check those two live.
+This is a research explainer, not a hands-on test. We haven't used the agent. Facts come from Google's official pages, checked December 18, 2026: the [launch post](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/), the [product page](https://gemini.google/overview/agent/), the [Gemini release notes](https://gemini.google/release-notes/), and the Gemini help pages listed at the end. Where Google's pages disagree, we say so.
 
 ## What It Is
 
@@ -40,7 +40,7 @@ Three things now sound alike:
 
 **It contacts you first.** With proactive help on, the agent can send a morning rundown from Gmail and Calendar and flag things like an unpaid invoice, a double-booking or a flight delay. You can mute topics or switch proactive updates off in Task settings.
 
-**It's one continuous thread.** There's no need to start a new chat for each job, and you can't pick the model. Gemini chooses one for you. Regular chats and Notebooks aren't going away.
+**It's one continuous thread.** There's no need to start a new chat for each job, and you can't pick the model. Gemini chooses one for you. Regular chats still work as before.
 
 **It acts as well as answers.** Examples include drafting Gmail replies, updating Calendar, researching prices and calling shops to check stock. An Activity view shows each step, and you can stop a task or take over the browser.
 
@@ -48,9 +48,9 @@ Three things now sound alike:
 
 ### Phone calls: check your country
 
-Google's pages don't match here. The launch post's footnote says calling works in the U.S., Canada, Australia and New Zealand. The product page lists the U.S., Canada and Australia. The late-November help article says U.S. only. If you're outside the U.S., treat calling as unconfirmed until you see it in your own app.
+Google's pages don't fully agree here. The launch post's footnote and the calling help article both list the U.S., Canada, Australia and New Zealand. The product page lists only the U.S., Canada and Australia. The same help article also still says Gemini only calls Google-verified U.S. businesses. If you're outside the U.S., treat calling as unconfirmed until you see it in your own app.
 
-That help article also says calls start with Gemini identifying itself as an AI assistant from Google on a recorded line, and that it can't call businesses in Louisiana, Indiana, Minnesota or Montana.
+That help article also says calls start with Gemini identifying itself as an AI assistant from Google on a recorded line, that your device language must be set to English, and that it can't call businesses in Quebec or in Louisiana, Indiana, Minnesota or Montana.
 
 ## What "Free" Covers
 
@@ -73,9 +73,9 @@ An agent that reads your inbox and can act on it deserves more care than a chatb
 
 **2. Training has fine print.** Google says it doesn't train its generative models directly on your Gmail inbox, Drive or Calendar. The same page says summaries, excerpts and inferences drawn from them *may* be used. Google also says chats are used for training when the relevant setting is on, and that human reviewers see a subset. Reviewed chats can be kept for up to three years, even if you delete them.
 
-**3. Prompt injection is a known risk.** Google warns that instructions hidden in a website, email or document could trick the agent into leaking data or sending messages. It lists safeguards, including read-only mode for unattended proactive checks and pauses before sharing health, financial or ID information. It also says Gemini "can make mistakes and do unexpected things."
+**3. Prompt injection is a known risk.** Google warns that malicious instructions could trick an agent into taking private information from your emails or documents and posting it on a public website. It lists safeguards, including read-only mode for unattended proactive checks and pauses for your permission before sharing information you may find sensitive. It also says Gemini "can make mistakes and do unexpected things."
 
-**4. Deleting chats doesn't delete everything.** Saved data from the remote browser, including sign-in cookies, is stored separately. You clear it in Task settings.
+**4. Deleting chats doesn't delete everything.** Saved data from the remote browser and remote computer is stored separately. You clear it in Task settings.
 
 ## Who It Matters For
 
