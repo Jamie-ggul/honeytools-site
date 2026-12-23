@@ -2,7 +2,7 @@
 title: "Runpod Pricing Explained (2026): Pods vs. Serverless, Storage, and the Costs People Miss"
 description: "How Runpod actually bills you in 2026: GPU Pod hourly rates, Secure vs. Community Cloud, Serverless per-second billing, storage fees, and the credit rules that can stop a Pod mid-run."
 pubDate: 2026-11-15
-updatedDate: 2026-12-09
+updatedDate: 2026-12-23
 tags: ["GPU Rental", "Runpod", "Pricing", "AI Hardware"]
 affiliate: true
 draft: false
@@ -12,7 +12,7 @@ draft: false
 
 ## A Quick Note on How This Was Put Together
 
-This is a research guide, not a hands-on test. Every price and rule below comes from Runpod's [pricing page](https://www.runpod.io/pricing) (which said "Updated November 12, 2026" when we checked) and its documentation on [Pod pricing](https://docs.runpod.io/pods/pricing), [Serverless pricing](https://docs.runpod.io/serverless/pricing), [billing](https://docs.runpod.io/accounts-billing/billing), and [choosing a Pod](https://docs.runpod.io/pods/choose-a-pod), all checked on **November 15, 2026**. *Update, December 9, 2026:* we rechecked the pricing page (now labeled "Updated December 3, 2026"). The B200 rose from $7.99 to $8.99 an hour and the B300 from $8.99 to $9.29; the other prices in the table below are unchanged. The page also no longer lists Community Cloud "from" prices, so we've revised that section. GPU prices move often, so treat the numbers as a snapshot and confirm them before you budget. The example calculations are ours and are labeled as estimates.
+This is a research guide, not a hands-on test. Every price and rule below comes from Runpod's [pricing page](https://www.runpod.io/pricing) (which said "Updated November 12, 2026" when we checked) and its documentation on [Pod pricing](https://docs.runpod.io/pods/pricing), [Serverless pricing](https://docs.runpod.io/serverless/pricing), [billing](https://docs.runpod.io/accounts-billing/billing), and [choosing a Pod](https://docs.runpod.io/pods/choose-a-pod), all checked on **November 15, 2026**. *Update, December 9, 2026:* we rechecked the pricing page (now labeled "Updated December 3, 2026"). The B200 rose from $7.99 to $8.99 an hour and the B300 from $8.99 to $9.29; the other prices in the table below are unchanged. The page also no longer lists Community Cloud "from" prices, so we've revised that section. *Update, December 23, 2026:* on our December 22 recheck, the pricing page (labeled "Updated December 15, 2026") listed standard network storage at $0.09/GB/month, up from $0.07, with no separate rate over 1 TB. We've updated the storage table and the examples that use it. GPU prices move often, so treat the numbers as a snapshot and confirm them before you budget. The example calculations are ours and are labeled as estimates.
 
 **About the link in this guide:** the Runpod link near the end is a referral link. Per Runpod's [referral program page](https://www.runpod.io/referral-program), when a new user signs up through a referral link and spends $10, both the new user and the referrer get a random credit between $5 and $500 (credits expire after 90 days), and the referrer earns 3% of the new user's Pod spend and 5% of their Serverless spend for the first six months. It doesn't change what you pay.
 
@@ -90,12 +90,11 @@ Data transfer in and out is free, per Runpod's docs. Storage isn't, and it's bil
 |---|---|---|
 | Container disk | $0.10/GB/month | Not charged (erased when the Pod stops) |
 | Volume disk | $0.10/GB/month | **$0.20/GB/month** |
-| Network volume (under 1 TB) | $0.07/GB/month | $0.07/GB/month |
-| Network volume (over 1 TB) | $0.05/GB/month | $0.05/GB/month |
+| Network volume (standard) | $0.09/GB/month | $0.09/GB/month |
 
 The pricing page also lists a High-Performance network storage tier at $0.14/GB/month.
 
-The detail people miss is the volume disk on a **stopped** Pod: it costs double the running rate and keeps billing until you delete the Pod. Keeping 200 GB of model files on a stopped Pod's volume disk is about $40 a month by our arithmetic; the same 200 GB on a standard network volume is about $14. Network volumes also survive Pod deletion and can be attached to new Pods, which is why they're usually the better home for model weights you reuse.
+The detail people miss is the volume disk on a **stopped** Pod: it costs double the running rate and keeps billing until you delete the Pod. Keeping 200 GB of model files on a stopped Pod's volume disk is about $40 a month by our arithmetic; the same 200 GB on a standard network volume is about $18. Network volumes also survive Pod deletion and can be attached to new Pods, which is why they're usually the better home for model weights you reuse.
 
 Runpod's docs also say the platform isn't designed for long-term storage, so back up anything important elsewhere.
 
@@ -112,7 +111,7 @@ These come from Runpod's [billing docs](https://docs.runpod.io/accounts-billing/
 
 ## Example Budgets (Our Estimates)
 
-**Hobbyist testing small models:** an RTX 4090 Pod for 3 hours a day, 20 days a month = 60 hours × $0.89 ≈ **$53**, plus a 100 GB network volume ≈ **$7**. Roughly $60 a month.
+**Hobbyist testing small models:** an RTX 4090 Pod for 3 hours a day, 20 days a month = 60 hours × $0.89 ≈ **$53**, plus a 100 GB network volume ≈ **$9**. Roughly $62 a month.
 
 **The forgotten Pod:** an H100 SXM left running for a full 30 days = 720 hours × $4.39 ≈ **$3,161**. The $80/hour default spending limit won't stop this, because the Pod is well under it, and a low-balance email only helps if you act on it. Set a reminder to stop Pods.
 
@@ -148,4 +147,4 @@ We've created an account and looked at the deploy screen (see our [GPU rental gu
 
 Runpod's pricing is easy to read once you separate the three meters: GPU time, storage, and your prepaid balance. The GPU rate is the number everyone compares, but the stopped-volume charge and the $0-balance rule are what tend to surprise people. Start small, keep weights on a network volume, and delete what you're not using.
 
-Sources: [Runpod pricing](https://www.runpod.io/pricing), [Runpod docs: Pod pricing](https://docs.runpod.io/pods/pricing), [Runpod docs: Serverless pricing](https://docs.runpod.io/serverless/pricing), [Runpod docs: Billing](https://docs.runpod.io/accounts-billing/billing), [Runpod docs: Choose a Pod](https://docs.runpod.io/pods/choose-a-pod), [Runpod referral program](https://www.runpod.io/referral-program) — all checked November 15, 2026. Pricing page rechecked December 9, 2026.
+Sources: [Runpod pricing](https://www.runpod.io/pricing), [Runpod docs: Pod pricing](https://docs.runpod.io/pods/pricing), [Runpod docs: Serverless pricing](https://docs.runpod.io/serverless/pricing), [Runpod docs: Billing](https://docs.runpod.io/accounts-billing/billing), [Runpod docs: Choose a Pod](https://docs.runpod.io/pods/choose-a-pod), [Runpod referral program](https://www.runpod.io/referral-program) — all checked November 15, 2026. Pricing page rechecked December 9 and December 22, 2026.

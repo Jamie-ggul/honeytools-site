@@ -2,6 +2,7 @@
 title: "Which GPU Should You Rent on Runpod? A VRAM-First Guide With 2026 Prices"
 description: "Runpod lists more than 20 GPUs, from a $0.27/hour RTX A5000 to a $9.29/hour B300. Here's how to size VRAM for your model, which cards are the cheapest per GB of memory, and worked examples for 8B, 32B, and 70B models."
 pubDate: 2026-12-08
+updatedDate: 2026-12-23
 tags: ["GPU Rental", "Runpod", "LLM", "AI Hardware", "How-To"]
 affiliate: true
 draft: false
@@ -117,7 +118,7 @@ If you just need answers from a model and don't need to host it yourself, compar
 
 **Pods vs. Serverless.** Everything above is Pod pricing. If you're serving a model to an app with uneven traffic, Runpod Serverless has its own (higher) hourly rates but scales to zero. For example, a 4090 is $1.34/hour as a Serverless worker vs. $0.89 as a Pod. Our [Runpod Serverless + vLLM guide](/guides/runpod-serverless-vllm-deploy-guide-2026/) covers setup and the settings that drive cost.
 
-**Storage is separate.** The GPU price doesn't include your files. Runpod's pricing page lists container disk at $0.10/GB/month, volume disk at $0.10 running and $0.20 idle, and standard network storage at $0.07/GB/month under 1 TB. Runpod's docs recommend network volumes for model weights and datasets because they persist after a Pod is deleted.
+**Storage is separate.** The GPU price doesn't include your files. Runpod's pricing page lists container disk at $0.10/GB/month, volume disk at $0.10 running and $0.20 idle, and standard network storage at $0.09/GB/month (rechecked December 22, 2026). Runpod's docs recommend network volumes for model weights and datasets because they persist after a Pod is deleted.
 
 **Secure vs. Community Cloud.** Runpod's docs describe Secure Cloud as running in "T3/T4 data centers" and Community Cloud as "peer-to-peer providers" with variable reliability. The same docs say Runpod is "no longer accepting new hosts for Community Cloud," while existing Community resources remain available. The prices in this guide are Secure Cloud list prices.
 
