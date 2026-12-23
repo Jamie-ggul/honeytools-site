@@ -2,7 +2,7 @@
 title: "Runpod vs. Vast.ai (2026): Pricing Models, Reliability, and Which One Fits Your Workload"
 description: "Runpod lists fixed hourly GPU prices; Vast.ai is a marketplace where hosts set their own. Here's how the two bill compute, storage, and bandwidth in 2026, what happens when your balance hits $0, and who each one suits."
 pubDate: 2026-11-24
-updatedDate: 2026-12-09
+updatedDate: 2026-12-23
 tags: ["GPU Rental", "Runpod", "Vast.ai", "Comparison", "AI Hardware"]
 affiliate: true
 draft: false
@@ -78,7 +78,7 @@ We can't give you a single "Vast.ai is X% cheaper than Runpod" figure, because V
 
 Both platforms keep charging for disk when you're not using the GPU.
 
-- **Runpod** (pricing page, Nov 24): container disk $0.10/GB/month; volume disk $0.10/GB/month while running and **$0.20/GB/month while the Pod is stopped**; standard network volumes $0.07/GB/month under 1 TB and $0.05/GB/month over 1 TB; a high-performance network storage tier at $0.14/GB/month.
+- **Runpod** (pricing page, Nov 24; network storage rechecked Dec 22): container disk $0.10/GB/month; volume disk $0.10/GB/month while running and **$0.20/GB/month while the Pod is stopped**; standard network volumes $0.09/GB/month, with no separate rate over 1 TB; a high-performance network storage tier at $0.14/GB/month.
 - **Vast.ai** (pricing docs): storage is "billed continuously while your instance exists, regardless of running state," and the docs warn you to delete instances completely to stop storage billing. Storage rates vary by host, so check the offer.
 
 On both, a stopped instance with a large disk is a quiet monthly charge. Delete what you don't need.

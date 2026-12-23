@@ -2,7 +2,7 @@
 title: "Rent a GPU to Run a Giant Open Model? What It Costs and When It's Worth It"
 description: "Running a model like Muse Spark Open takes roughly 700 GB of GPU memory. Here's what renting that on Runpod costs per hour, how it compares with a hosted API, and who should skip renting entirely."
 pubDate: 2026-10-24
-updatedDate: 2026-12-09
+updatedDate: 2026-12-23
 tags: ["AI Hardware", "Local AI", "GPU Rental", "Open Source AI"]
 affiliate: true
 draft: false
@@ -49,7 +49,7 @@ The B200 line only just clears the 700 GB minimum, leaves almost no room for lon
 A few cost details from Runpod's documentation:
 
 - **Billing is per second or finer** (the docs say per second; the console showed "billed per millisecond"), with no charge for data in or out.
-- **Storage costs extra.** Network volumes run $0.07 per GB per month under 1 TB, which for 530 GB of weights is about $37 a month. Volume disks cost $0.10 per GB per month while running and $0.20 while a Pod is stopped, so the same weights would be about $53 running or $106 stopped.
+- **Storage costs extra.** Network volumes run $0.09 per GB per month (Runpod's pricing page, rechecked December 22, 2026), which for 530 GB of weights is about $48 a month. Volume disks cost $0.10 per GB per month while running and $0.20 while a Pod is stopped, so the same weights would be about $53 running or $106 stopped.
 - **You need credit up front.** Runpod requires at least one hour's worth of credit for your chosen configuration to start an on-demand Pod, so about $42 for eight H200s or $37 for seven.
 - **Balance hitting zero stops the Pod**, and without a network volume your data can't be recovered.
 - **There's a default spending limit of $80 per hour** across all resources, enough for the setups above but worth knowing about.
