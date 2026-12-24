@@ -2,12 +2,13 @@
 title: "Meta Muse AI Agent Explained: Features, Pricing, Mac App, and the Security Questions"
 description: "Meta's personal AI agent Muse can work across your Mac's files, mail, messages, and calendar — and it picked up a security scare within weeks of launch. Here's what Muse does, what it costs, and what to know before you give it access."
 pubDate: 2026-10-03
+updatedDate: 2026-12-24
 tags: ["AI Trends", "Meta", "AI Agents", "Muse"]
 mainKeyword: "Meta Muse AI agent"
 draft: false
 ---
 
-**TL;DR:** Muse is Meta's new personal AI agent: a free-to-start assistant (with paid tiers at $20 and $100 per month) that lives on your phone, in a web app, in WhatsApp, and — since mid-September — in a Mac app that can work across your files, mail, messages, calendar, and notes. It was an instant hit by download numbers, and it also had a publicly disclosed Mac security flaw within weeks, which Meta patched quickly but described as a local issue. Muse is genuinely interesting as a product, and it's also a good case study in why giving an AI agent broad access to your computer deserves some caution.
+**TL;DR:** Muse is Meta's new personal AI agent: a free-to-start assistant (with paid tiers at $20 and $100 per month) that lives on your phone, in a web app, in WhatsApp, and — since mid-September — in a Mac app that can work across your files, mail, messages, calendar, and notes. It was an instant hit by download numbers, it is no longer U.S.-only (Meta launched it in the EU on December 7, 2026), and it also had a publicly disclosed Mac security flaw within weeks, which Meta patched quickly but described as a local issue. Muse is genuinely interesting as a product, and it's also a good case study in why giving an AI agent broad access to your computer deserves some caution.
 
 ## A Quick Note on How This Was Put Together
 
@@ -17,7 +18,23 @@ This is a research roundup, not a hands-on review — we haven't used Muse ourse
 
 Meta describes Muse as a personal AI agent meant to get things done across everyday life, not just answer questions. You can give it a name and an avatar, ask it to take on tasks, and it keeps working in the background. Tasks you start on your phone can be picked up from the Mac app or from WhatsApp, which is a big part of Meta's pitch: one agent that follows you across devices rather than a separate chatbot in each app.
 
-It launched in the U.S. in early September 2026, initially on mobile and the web, and is currently U.S.-only according to the coverage we found, with expansion to other countries described as planned.
+It launched in the U.S. in early September 2026, initially on mobile and the web.
+
+## Where Muse Is Available Now
+
+*Updated December 24, 2026.* Muse started as a U.S.-only product, but that has changed quickly. Meta has since posted launch announcements for Singapore (October 27), Australia (November 17), the UK (late November), and the European Union (December 7, 2026). Canada was added in September, per reporting on Meta's announcement.
+
+Per Meta's EU announcement:
+
+- **Who:** anyone 18 or older in the EU.
+- **Where:** the Muse app on iOS and Android, the muse.ai website, and chat inside WhatsApp. The EU post doesn't mention a Mac app.
+- **Price:** free for most uses, with optional subscriptions. The EU post doesn't list prices, so the $20 and $100 tiers below come from U.S. launch coverage and may not match EU pricing.
+- **AI training setting:** you can choose whether your Muse interactions are used to train Meta's AI and switch it off in Settings. The post doesn't say whether this starts on or off, so check it when you sign up.
+- **Ads and private messages:** Meta says Muse conversations and the data in its virtual machine aren't shared with its ad systems, and that private messages like emails and Instagram DMs aren't used to develop AI models.
+- **Partners:** Meta mentions local connector partners and retailers but didn't name any EU partners at launch.
+- **AI glasses:** described as coming "in the months ahead."
+
+Some coverage lists other markets too, and launch dates differ by a day between outlets in a few cases. Meta's own pages are the best place to confirm whether Muse is available where you live.
 
 ## The Mac App and "Computer Use"
 
@@ -74,7 +91,7 @@ The takeaway isn't that Muse is uniquely unsafe — it's that an agent with deep
 There's a free tier with a weekly token allowance, according to launch coverage; paid plans at $20 and $100 per month raise the limit. Check Meta's site for current terms.
 
 **Is Muse available outside the U.S.?**
-Not at launch, per reporting — it's U.S.-only for now, with other countries described as planned.
+Yes, as of late 2026. Meta has announced launches in Singapore, Australia, the UK, and the EU (December 7, 2026), and Canada was added in September per reporting. In the EU it's for adults 18+ on iOS, Android, the web, and WhatsApp.
 
 **Did Meta fix the Mac security issue?**
 Reports say Meta shipped a hotfix quickly after the issue became public, removing the debug setting involved. Meta characterized it as a local issue rather than a remote exploit.
@@ -88,4 +105,4 @@ Muse shows how quickly "AI agent on your computer" has moved from demo to mainst
 
 Related: Google launched a free rival in four countries on December 14, 2026. See our [Gemini agent explainer](/trends/gemini-agent-explained/).
 
-Sources: [9to5Mac](https://9to5mac.com/2026/09/17/meta-ai-launches-muse-personal-agent-including-a-new-mobile-app-for-iphone/), [MarkTechPost](https://www.marktechpost.com/2026/09/19/meta-launches-muse-for-mac/), [Tech Insider](https://tech-insider.org/meta-muse-personal-ai-agent-launch-2026/), [TechRadar](https://www.techradar.com/pro/security/meta-muse-already-has-a-majorly-worrying-zero-day-security-issue), [InfoQ](https://www.infoq.com/news/2026/09/meta-muse-zeroday/), [NewsBytes](https://www.newsbytesapp.com/news/science/meta-s-muse-app-had-a-critical-0-day-vulnerability-fixed/story), [Techdirt](https://www.techdirt.com/2026/09/24/metas-ai-agent-muse-launches-with-nasty-zero-day-flaw-then-gets-blocked-by-amazon/)
+Sources: [Meta Newsroom: Muse in the EU](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/), [Meta Newsroom: Muse in Australia](https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/), [9to5Mac: EU expansion](https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/), [iPhone in Canada](https://www.iphoneincanada.ca/2026/09/18/metas-muse-ai-agent-is-now-available-in-canada/), [9to5Mac](https://9to5mac.com/2026/09/17/meta-ai-launches-muse-personal-agent-including-a-new-mobile-app-for-iphone/), [MarkTechPost](https://www.marktechpost.com/2026/09/19/meta-launches-muse-for-mac/), [Tech Insider](https://tech-insider.org/meta-muse-personal-ai-agent-launch-2026/), [TechRadar](https://www.techradar.com/pro/security/meta-muse-already-has-a-majorly-worrying-zero-day-security-issue), [InfoQ](https://www.infoq.com/news/2026/09/meta-muse-zeroday/), [NewsBytes](https://www.newsbytesapp.com/news/science/meta-s-muse-app-had-a-critical-0-day-vulnerability-fixed/story), [Techdirt](https://www.techdirt.com/2026/09/24/metas-ai-agent-muse-launches-with-nasty-zero-day-flaw-then-gets-blocked-by-amazon/)
