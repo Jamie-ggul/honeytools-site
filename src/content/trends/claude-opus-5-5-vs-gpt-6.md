@@ -72,4 +72,6 @@ Probably not on its own. The gaps here are meaningful at scale (cost-per-task, b
 
 This is really a story about pricing pressure, not a single clear winner. Anthropic pushed Opus 5.5's capability up while cutting price, and OpenAI responded not by matching Opus on quality but by undercutting it hard on cost with Sol and Luna. If you're picking based on raw output quality, the current data points toward Claude. If you're picking based on running things at scale affordably, GPT-6's new variants make a real case. Worth revisiting this comparison again once OpenAI's flagship Astra and Anthropic's next release cycle actually go head-to-head on the same footing.
 
+Related: Anthropic released Claude Opus 5.6 on December 21, 2026, at the same $4/$20 price. See our [Claude Opus 5.6 explainer](/trends/claude-opus-5-6-explained/) for what changed.
+
 Sources: [SiliconANGLE](https://siliconangle.com/2026/09/22/anthropic-releases-claude-opus-5-5-and-openai-counters-with-two-cheaper-gpt-6-models/), [Artificial Analysis](https://artificialanalysis.ai/models/releases/comparisons/gpt-6-sol-vs-claude-opus-5-5), [Tom's Guide](https://www.tomsguide.com/ai/i-tested-chatgpt-6-vs-claude-opus-5-5-with-5-everyday-prompts-it-wasnt-even-close)

@@ -80,4 +80,6 @@ Argon is a different tier and isn't broadly available yet; see our [Gemini 4 Arg
 
 The story here is that pricing has converged at the mid-tier, so the decision moves from the sticker price to the fine print: long-prompt billing and how each model handles messy real tasks. If you're building something at scale, model out your actual token patterns before you pick.
 
+Related: Anthropic released Claude Sonnet 5.6, the successor to Sonnet 5.5, on December 21, 2026, at the same $2/$10 price, and is now the free plan's default. See our [Claude Opus 5.6 explainer](/trends/claude-opus-5-6-explained/), which covers both 5.6 models.
+
 Sources: [Anthropic pricing](https://platform.claude.com/docs/en/about-claude/pricing), [OpenAI API pricing](https://developers.openai.com/api/docs/pricing), [MarkTechPost](https://www.marktechpost.com/2026/09/28/anthropic-releases-claude-sonnet-5-5-70-6-on-terminal-bench-4-0-at-the-same-2-10-price/), [DataCamp](https://www.datacamp.com/blog/gpt-6-1-sol-vs-claude-sonnet-5-5), [LLM Stats](https://llm-stats.com/models/compare/claude-sonnet-5-5-vs-gpt-6.1-sol)
