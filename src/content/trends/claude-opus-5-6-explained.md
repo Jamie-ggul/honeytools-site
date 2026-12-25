@@ -7,7 +7,7 @@ mainKeyword: "Claude Opus 5.6"
 draft: false
 ---
 
-**TL;DR:** On December 21, 2026, Anthropic released **Claude Opus 5.6** and **Claude Sonnet 5.6**. Prices didn't move: Opus 5.6 is **$4 input / $20 output** per million tokens and Sonnet 5.6 is **$2 / $10**, the same as Opus 5.5 and Sonnet 5.5. Both have a 1M-token context window and 128K max output. Anthropic says Opus 5.6 reads sources more carefully, checks its own work more, and is much better at visual and spatial work (charts, dense documents, front-end pages, 3D models). Sonnet 5.6 is now the **default model on the free Claude plan**. Developers should read the fine print before switching: thinking is always on, structured outputs no longer guarantee a schema match, and some settings (prefill, forced tool use, sampling parameters) can now return errors. Anthropic also added new safety classifiers that send a small share of requests in biology, cybersecurity, cryptography and LLM pretraining research back to the 5.5 models. Paid Claude plans in eligible countries get up to 2x usage limits until January 3.
+**TL;DR:** On December 21, 2026, Anthropic released **Claude Opus 5.6** and **Claude Sonnet 5.6**. Prices didn't move: Opus 5.6 is **$4 input / $20 output** per million tokens and Sonnet 5.6 is **$2 / $10**, the same as Opus 5.5 and Sonnet 5.5. Both have a 1M-token context window and 128K max output. Anthropic says Opus 5.6 reads sources more carefully, checks its own work more, and is much better at visual and spatial work (charts, dense documents, front-end pages, 3D models). Sonnet 5.6 is now the **default model on the free Claude plan**. Developers should read the fine print before switching: thinking is always on, structured outputs no longer guarantee a schema match, and some settings (prefill, forced tool use, sampling parameters) can now return errors. Anthropic also added new safety classifiers that send a small share of requests in biology, cybersecurity, cryptography and LLM pretraining research back to the 5.5 models. Eligible paid Claude plans get up to 2x usage limits until January 3.
 
 ## A Quick Note on How This Was Put Together
 
@@ -66,19 +66,19 @@ Per the changelog and the model page:
 - **Structured outputs no longer guarantee a schema match.** If your code assumes valid JSON every time, add validation and a retry.
 - **Some settings can return a 400 error,** including prefill, forced tool use and sampling parameters. Editing earlier turns while sending thinking blocks back can also fail.
 - **Thinking summaries no longer stream.**
-- **Data retention:** the Claude API requires 30-day retention unless your organization is eligible for zero data retention.
+- **Data retention:** Opus 5.6 requires 30-day data retention unless your organization is eligible for zero data retention. On the Claude API, a request that doesn't meet this returns a 400 error.
 
 Anthropic's migration advice for Sonnet 5.5 users who ran without thinking: set effort to Low and raise `max_tokens`.
 
 ### New safety classifiers
 
-Anthropic says Opus 5.6 meets its CB-2 biology threshold without safeguards and that its public release was delayed to strengthen protections. Both models now run classifiers for biology, cybersecurity, cryptography (including a lot of number theory research), harmful images and, for Opus 5.6 only, LLM pretraining research. Most blocked requests are rerouted to the previous model (Opus 5.6 to Opus 5.5, Sonnet 5.6 to Sonnet 5.5) rather than refused outright. Anthropic estimates trigger rates under 0.5% for cyber and biology and under 0.1% for the rest. Security professionals who hit false positives can apply to Anthropic's Cyber Verification Program, which Anthropic says now has a simpler Defense Access tier.
+Anthropic says Opus 5.6 meets its CB-2 biology threshold without safeguards and that its public release was delayed to strengthen protections. Both models now run classifiers for biology, cybersecurity, cryptography and advanced mathematics (most research on cryptography, number theory, complexity theory and quantum algorithms), harmful images and, for Opus 5.6 only, LLM pretraining research. Most blocked requests are rerouted to the previous model (Opus 5.6 to Opus 5.5, Sonnet 5.6 to Sonnet 5.5) rather than refused outright; blocked images are the exception and aren't rerouted. Anthropic estimates trigger rates under 0.5% for cyber and biology and under 0.1% for the rest. Security professionals who hit false positives can apply to Anthropic's Cyber Verification Program, which Anthropic says now has a simpler Defense Access tier.
 
 ## Who It Matters For
 
 **Free Claude users.** You're now on Sonnet 5.6 by default, a real upgrade at no cost.
 
-**Paid subscribers.** Until January 3 (4 p.m. PT), eligible Pro, Max, Ultra, Team and seat-based Enterprise plans get up to 2x usage. Anthropic says the promotion isn't available in the EU, the UK and a few other countries. A one-time banked limit reset was only usable through December 24, so it has already expired.
+**Paid subscribers.** From December 21 until January 3 (4 p.m. PT), eligible Pro, Max, Ultra, Team and seat-based Enterprise plans get up to 2x usage. Anthropic says accounts (or organizations, for Team and Enterprise) created before December 21 at 10 a.m. PT get it automatically. A one-time banked limit reset was only usable through December 24 (11:59 p.m. PT), so it has already expired.
 
 **Enterprise admins.** Both models are **off by default** on Enterprise. An owner can turn them on under Organization settings > Models. On January 5, Enterprise access and defaults update based on current settings unless an owner opts out first, so check now.
 
