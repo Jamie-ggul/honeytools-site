@@ -3,6 +3,7 @@ title: "Fireflies.ai vs. Fathom (2026): Free Plans, Pricing, and Which AI Noteta
 description: "A researched comparison of Fireflies.ai and Fathom in 2026: what each free plan really includes, monthly vs. annual pricing per seat, CRM and team features, compliance, and who should pick which."
 tool: "Fireflies.ai"
 pubDate: 2026-12-03
+updatedDate: 2026-12-30
 tags: ["Fireflies.ai", "Fathom", "AI Meeting Assistant", "Comparison"]
 affiliateUrl: "https://fireflies.ai/?fpr=honeytools"
 affiliateApproved: true
@@ -100,7 +101,7 @@ On paper, Fathom's Business plan is more sales-focused, with unlimited CRM-conne
 Fathom lists HIPAA compliance with a standard BAA from its Team plan. Fireflies lists a BAA on its Enterprise plan.
 
 **Can I use either without a bot joining the call?**
-Fathom's free plan lists a choice between bot-free capture (in beta) and bot capture. We didn't find a bot-free option listed on Fireflies' pricing page.
+Fathom's free plan lists a choice between bot-free capture (in beta) and bot capture. Fireflies doesn't list it on the pricing page, but its help center describes recording without a bot in the Fireflies desktop app for Windows and Mac: it captures your computer's system audio and produces a transcript and summary, but doesn't save audio or video files, and speakers show as Speaker 1 / Speaker 2 instead of names. Fireflies says Sales Assist still needs the bot. ([Fireflies guide](https://guide.fireflies.ai/articles/6666374717-how-to-record-meetings-without-a-bot-on-the-fireflies-desktop-app), checked December 30, 2026)
 
 ## Final Thoughts
 
