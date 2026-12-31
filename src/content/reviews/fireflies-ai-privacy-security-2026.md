@@ -3,6 +3,7 @@ title: "Is Fireflies.ai Safe to Use? Privacy, Security & Data Concerns Explained
 description: "What actually happens to your meeting data on Fireflies.ai — data retention, encryption, AI training policy, recording consent, and who can access your transcripts."
 tool: "Fireflies.ai"
 pubDate: 2026-09-14
+updatedDate: 2026-12-30
 tags: ["Fireflies.ai", "Privacy", "Data Security", "Compliance"]
 affiliateUrl: "https://fireflies.ai/?fpr=honeytools"
 affiliateApproved: true
@@ -37,7 +38,7 @@ Within your own organization, Fireflies' admin controls (Super Admin access, a r
 
 ## If the Bot Itself Is the Concern
 
-Some of the hesitation around tools like Fireflies isn't really about the security policy — it's discomfort with a visible AI participant joining every call in the first place. If that's your actual objection rather than the specific security practices, it's worth knowing there are bot-free alternatives; we cover one (Granola) in the [Fireflies alternatives roundup](/reviews/fireflies-ai-alternatives-2026/).
+Some of the hesitation around tools like Fireflies isn't really about the security policy — it's discomfort with a visible AI participant joining every call in the first place. If that's your actual objection rather than the specific security practices, it's worth knowing you have bot-free options. Fireflies' own desktop app (Windows and Mac) can record without a bot by capturing system audio; per Fireflies' help center it doesn't save audio or video files in that mode, and it offers optional consent notices such as an audio message, though if you turn those off it's on you to tell participants ([Fireflies guide](https://guide.fireflies.ai/articles/6666374717-how-to-record-meetings-without-a-bot-on-the-fireflies-desktop-app), checked December 30, 2026). Outside Fireflies, Granola also skips the bot; see [Fireflies vs. Granola](/reviews/fireflies-ai-vs-granola-2026/) and the [Fireflies alternatives roundup](/reviews/fireflies-ai-alternatives-2026/).
 
 ## FAQ
 

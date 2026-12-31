@@ -1,8 +1,40 @@
 {
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-30",
   "currency": "USD",
   "unit": "per 1 million tokens",
   "models": [
+    {
+      "id": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "vendor": "Anthropic",
+      "input": 4.0,
+      "output": 20.0,
+      "cached": 0.2,
+      "note": "Standard tier, same per-token price as Opus 5.5 per Anthropic's pricing page. Same tokenizer note as Opus 5.5: about 30% more tokens for the same text than pre-4.7 Claude models. Fast mode is priced separately and isn't included here.",
+      "sources": [
+        {
+          "label": "Anthropic pricing docs",
+          "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+        }
+      ],
+      "post": "/trends/claude-opus-5-6-explained/"
+    },
+    {
+      "id": "claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6",
+      "vendor": "Anthropic",
+      "input": 2.0,
+      "output": 10.0,
+      "cached": 0.1,
+      "note": "Standard tier, same per-token price as Sonnet 5.5 per Anthropic's pricing page. Same tokenizer note: about 30% more tokens for the same text than pre-4.7 Claude models.",
+      "sources": [
+        {
+          "label": "Anthropic pricing docs",
+          "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+        }
+      ],
+      "post": "/trends/claude-opus-5-6-explained/"
+    },
     {
       "id": "claude-opus-5-5",
       "name": "Claude Opus 5.5",
